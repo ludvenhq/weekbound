@@ -1,12 +1,12 @@
 {
   "summary": "Back after a break? Ignore the noise, do these.",
-  "about": "For a character back in Midnight after a break, from a few months to a few years. Retail shows you dozens of quests at once; this road keeps three on the table each week: the story to level 90, enough gear for group content, and your first Great Vault. Everything else can wait. Five short stages, then pick your next road.",
-  "season": "Midnight Season 2 (patch 12.1.5)",
-  "checked": "2026-10-18",
+  "about": "For a character back in Midnight after a break, from a few months to a few years. Midnight's story starts at level 80. Retail shows you dozens of quests at once; this road keeps three on the table each week: the story to level 90, enough gear for group content, and your first Great Vault. Everything else can wait. Five short stages, then pick your next road.",
+  "season": "Midnight Season 2 (patch 12.1.7)",
+  "checked": "2026-12-30",
   "road": {
     "v": 1,
     "id": "sr-returning-player",
-    "rev": 2,
+    "rev": 3,
     "title": "Returning Player",
     "pace": "weekly",
     "author": "Ludven",
@@ -49,10 +49,10 @@
             "achievementId": 41804
           },
           {
-            "id": "story-voidstorm",
+            "id": "story-arator",
             "type": "achievement",
-            "label": "Finish the Voidstorm story (Breaching the Voidstorm)",
-            "achievementId": 41806
+            "label": "Finish Arator's story (Arator's Journey); with Zul'Aman and Harandar done, it opens Voidstorm",
+            "achievementId": 41805
           }
         ]
       },
@@ -60,10 +60,10 @@
         "name": "First gear",
         "steps": [
           {
-            "id": "story-midnight",
+            "id": "story-voidstorm",
             "type": "achievement",
-            "label": "Finish the whole Midnight story, Arator's chapters too (Midnight)",
-            "achievementId": 42045
+            "label": "Finish the Voidstorm story, the last stretch to level 90 (Breaching the Voidstorm)",
+            "achievementId": 41806
           },
           {
             "id": "first-delve",

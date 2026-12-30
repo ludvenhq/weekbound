@@ -1,8 +1,8 @@
 {
   "summary": "From your first timed key to Keystone Master and the Curve.",
-  "about": "For a player who wants this season's PvE ladder, one rung a week: Mythic+ from your first timed key to a rating of 2,000, the raid from your first clear to Ahead of the Curve on Heroic, and a fuller Great Vault as the weeks go on. A rung can take more than a week; the road waits.",
-  "season": "Midnight Season 2 (patch 12.1.5)",
-  "checked": "2026-10-18",
+  "about": "For a player who wants this season's PvE ladder, one rung a week: Mythic+ from your first timed key to a rating of 2,000, the raid from your first clear to Ahead of the Curve on Heroic, and a fuller Great Vault as the weeks go on. A rung can take more than a week; the road waits, but its rewards end when Season 2 does.",
+  "season": "Midnight Season 2 (patch 12.1.7)",
+  "checked": "2026-12-30",
   "road": {
     "v": 1,
     "id": "sr-season-pve-ladder",
