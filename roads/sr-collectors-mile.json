@@ -1,12 +1,12 @@
 {
   "summary": "Midnight's maps, treasures and mounts, one quiet evening at a time.",
   "about": "A road for the evenings when nothing is urgent: explore every corner of Midnight, find its hidden treasures and glyphs, and collect the mounts they lead to, from the treasure mounts to a renown mount each from Silvermoon and the Amani. Free pace: the next stage opens as soon as you finish one, and nothing here ends with the season.",
-  "season": "Midnight Season 2 (patch 12.1.5)",
-  "checked": "2026-10-18",
+  "season": "Midnight Season 2 (patch 12.1.7)",
+  "checked": "2026-12-30",
   "road": {
     "v": 1,
     "id": "sr-collectors-mile",
-    "rev": 1,
+    "rev": 2,
     "title": "Collector's Mile",
     "pace": "free",
     "author": "Ludven",
@@ -110,7 +110,7 @@
           {
             "id": "harandar-set",
             "type": "achievement",
-            "label": "Finish the Harandar set: treasures, rares, moths and the Legends of the Haranir, a few weeks' work (That's Aln, Folks!)",
+            "label": "Finish the Harandar set: treasures, rares, moths and the Legends of the Haranir, at least seven weeks' work (That's Aln, Folks!)",
             "achievementId": 62260
           },
           {
